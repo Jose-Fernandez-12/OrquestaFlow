@@ -4,11 +4,11 @@ OrquestaFlow es una plataforma visual integral para el diseno, ejecucion y orque
 
 ## Demo
 
-![Demo de OrquestaFlow](docs/demo.gif)
+[![Demo de OrquestaFlow](docs/preview.webp)](docs/demo.mp4)
 
-El flujo del video recorre una lista de 6 tickets, los enruta por prioridad con un Switch dentro de un bucle For Each y exporta el resultado a CSV. Las ramas que la condicion no toma quedan marcadas como omitidas en el lienzo, y el avance nodo por nodo llega por WebSockets mientras la ejecucion corre. Antes y despues del lienzo el recorrido pasa por el dashboard, la lista de flujos, las conexiones a bases de datos, el programador por cron y el historial de ejecuciones.
+El recorrido pasa por el dashboard, arma un flujo arrastrando nodos, lo ejecuta, lo depura paso a paso y termina en la traza de la ejecucion. En la parte en vivo, el flujo reparte 6 tickets por prioridad con un Switch dentro de un bucle For Each y exporta el resultado a CSV. Las ejecuciones son reales; los tickets, las ventas y el historial son datos de ejemplo.
 
-Tambien disponible en [MP4](docs/demo.mp4).
+Haz clic en la imagen para ver el [video completo](docs/demo.mp4).
 
 ---
 
