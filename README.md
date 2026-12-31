@@ -2,6 +2,14 @@
 
 OrquestaFlow es una plataforma visual integral para el diseno, ejecucion y orquestacion de flujos de trabajo (pipelines) de datos. Permite conectar nodos de manera interactiva en un lienzo drag-and-drop para ingerir datos de APIs y bases de datos, transformarlos mediante scripts o bifurcaciones condicionales, iterar registros y exportar resultados estructurados.
 
+## Demo
+
+[![Demo de OrquestaFlow](docs/preview.webp)](docs/demo.mp4)
+
+El recorrido pasa por el dashboard, arma un flujo arrastrando nodos, lo ejecuta, lo depura paso a paso y termina en la traza de la ejecucion. En la parte en vivo, el flujo reparte 6 tickets por prioridad con un Switch dentro de un bucle For Each y exporta el resultado a CSV. Las ejecuciones son reales; los tickets, las ventas y el historial son datos de ejemplo.
+
+Haz clic en la imagen para ver el [video completo](docs/demo.mp4).
+
 ---
 
 ## Funcionalidades Principales
